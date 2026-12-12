@@ -145,6 +145,27 @@ h2::after {
   font-style: italic;
   margin: 0.55rem 0 0.25rem;
 }
+/* ---------- Hero photograph ---------- */
+.hero-frame {
+  margin: 2.2rem auto 0;
+  border: 1px solid var(--gold-soft);
+  outline: 1px solid var(--line);
+  outline-offset: 5px;
+  background: linear-gradient(160deg, #f7f1e3, #efe6d2);
+  padding: 0.6rem;
+}
+.hero-frame img {
+  width: 100%; height: auto; display: block;
+  cursor: zoom-in;
+}
+.hero-caption {
+  text-align: center;
+  color: var(--ink-soft);
+  font-size: 0.95rem;
+  font-style: italic;
+  margin: 0.55rem 0 0.25rem;
+}
+
 .about-card {
   background: var(--card);
   border: 1px solid var(--line);
