@@ -139,22 +139,21 @@
     }, { passive: true });
   }
 
-  // The portrait photograph at the top of the page joins the same lightbox.
-  var portrait = document.querySelector(".portrait-frame img");
-  if (portrait) {
-    portrait.tabIndex = 0;
-    portrait.setAttribute("role", "button");
-    portrait.setAttribute("aria-label", "View this photograph full screen");
-    portrait.addEventListener("click", function () {
-      openLightbox([portrait.getAttribute("src")], 0, portrait.alt);
+  // The portrait and hero photographs join the same lightbox.
+  document.querySelectorAll(".portrait-frame img, .hero-frame img").forEach(function (photo) {
+    photo.tabIndex = 0;
+    photo.setAttribute("role", "button");
+    photo.setAttribute("aria-label", "View this photograph full screen");
+    photo.addEventListener("click", function () {
+      openLightbox([photo.getAttribute("src")], 0, photo.alt);
     });
-    portrait.addEventListener("keydown", function (event) {
+    photo.addEventListener("keydown", function (event) {
       if (event.key === "Enter" || event.key === " ") {
         event.preventDefault();
-        openLightbox([portrait.getAttribute("src")], 0, portrait.alt);
+        openLightbox([photo.getAttribute("src")], 0, photo.alt);
       }
     });
-  }
+  });
 
   fetch("stories.json", { cache: "no-cache" })
     .then(function (res) { return res.json(); })
