@@ -36,5 +36,121 @@
     "images": [
       "images/1a1a383227b062ce-1.jpeg"
     ]
+  },
+  {
+    "id": "2026-12-22-photographs",
+    "name": "Dave Dell'Aquila",
+    "email": "dave@dellaquila.com",
+    "date": "2026-12-22",
+    "title": "Photographs",
+    "paragraphs": [
+      "From the family albums: Emil at work, at the wheel, at the table — and, above all, traveling. One from the working years, then 2000 to 2021."
+    ],
+    "images": [
+      {
+        "src": "images/emil-office-bw.jpg",
+        "caption": "At his desk at work — believed to be Fairchild Semiconductor, where as an early employee he knew most of the founders."
+      },
+      {
+        "src": "images/emil-patio-wave.jpg",
+        "caption": "Thanksgiving Day, 2000 — the wave."
+      },
+      {
+        "src": "images/emil-restaurant-pair.jpg",
+        "caption": "Dinner out, April 2001."
+      },
+      {
+        "src": "images/emil-engine-hoist.jpg",
+        "caption": "A rebuilt engine comes down on the hoist — December 27, 2001."
+      },
+      {
+        "src": "images/emil-engine-install.jpg",
+        "caption": "Guiding it home, the same afternoon."
+      },
+      {
+        "src": "images/emil-model-a-garage.jpg",
+        "caption": "The finished car: a 1930 Ford Model A coupe — June 2002."
+      },
+      {
+        "src": "images/emil-candlelit-dinner.jpg",
+        "caption": "Christmas Eve, 2003."
+      },
+      {
+        "src": "images/emil-nuremberg-palace.jpg",
+        "caption": "The Palace of Justice, Nuremberg — May 22, 2011."
+      },
+      {
+        "src": "images/emil-nuremberg-board.jpg",
+        "caption": "At the Nuremberg Trials memorial — May 22, 2011."
+      },
+      {
+        "src": "images/emil-nuremberg-door.jpg",
+        "caption": "The court entrance, Nuremberg — 2011."
+      },
+      {
+        "src": "images/emil-courtroom-600.jpg",
+        "caption": "Inside Courtroom 600, where the Nuremberg Trials were held — 2011."
+      },
+      {
+        "src": "images/emil-conversation.jpg",
+        "caption": "In conversation over dinner, Germany — May 22, 2011."
+      },
+      {
+        "src": "images/emil-platter.jpg",
+        "caption": "The platter arrives — Germany, May 22, 2011."
+      },
+      {
+        "src": "images/emil-hundsfeld-stone.jpg",
+        "caption": "The Hundsfeld memorial stone — May 23, 2011. The plaque marks where the village center stood: a village first mentioned in 1180, absorbed into the military training grounds in 1936, its people resettled, its destruction begun in 1945."
+      },
+      {
+        "src": "images/emil-roadside.jpg",
+        "caption": "By the road near Hundsfeld — May 23, 2011."
+      },
+      {
+        "src": "images/emil-field.jpg",
+        "caption": "The field at Hundsfeld — May 25, 2011, where his uncle Ralph was shot down in the Second World War."
+      },
+      {
+        "src": "images/emil-lakeside-lunch.jpg",
+        "caption": "Lakeside lunch in Italy, with his nephew Paul Pepe — May 31, 2011."
+      },
+      {
+        "src": "images/emil-stelvio.jpg",
+        "caption": "Above the Stelvio Pass — June 2, 2011."
+      },
+      {
+        "src": "images/emil-lake-boat.jpg",
+        "caption": "On the water in Italy — June 5, 2011."
+      },
+      {
+        "src": "images/emil-beer-hall.jpg",
+        "caption": "A Munich beer hall, with Paul Pepe — June 14, 2011."
+      },
+      {
+        "src": "images/emil-bicycle.jpg",
+        "caption": "Still riding at 83 — Memorial Day, 2014."
+      },
+      {
+        "src": "images/emil-profile-smile.jpg",
+        "caption": "Christmas Eve, 2015."
+      },
+      {
+        "src": "images/emil-linguine.jpg",
+        "caption": "Linguine and clams — May 2016."
+      },
+      {
+        "src": "images/emil-trike.jpg",
+        "caption": "The three-wheeler — December 2017. Eighty-six, and still rolling."
+      },
+      {
+        "src": "images/emil-overlook.jpg",
+        "caption": "“Somewhere South of Hollister” — an MG run, October 2019."
+      },
+      {
+        "src": "images/emil-90th-birthday.jpg",
+        "caption": "Ninety years — May 2021."
+      }
+    ]
   }
 ]

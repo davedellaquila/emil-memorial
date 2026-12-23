@@ -56,6 +56,11 @@ move between them, with a small position count ("2 / 3").
 ]
 ```
 
+An image entry may also be an object — `{"src": "images/x.jpg", "caption": "…"}`
+— in which case the caption shows under the photograph and in the lightbox.
+(Dave's "Photographs" entry, added Dec 22, 2026, uses this form; its images
+are web-sized copies — the originals are preserved in the upload archive.)
+
 ## Removing a story
 
 Dave asks Astro. Astro deletes the story's entry from `stories.json`, deletes
